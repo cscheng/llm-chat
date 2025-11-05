@@ -1,0 +1,26 @@
+<!doctype html>
+<html>
+<head>
+    <title>LLM Chat</title>
+    <link rel="stylesheet" href="style.css">
+    <script type="module" src="main.js"></script>
+</head>
+<body>
+    <main id="chat"></main>
+    <form>
+        <input type="text" placeholder="Ask me anything">
+    </form>
+    <template id="user-message-template">
+        <div class="message user-message">
+            <div class="message-role">You</div>
+            <div class="message-content"></div>
+        </div>
+    </template>
+    <template id="assistant-message-template">
+        <div class="message assistant-message">
+            <div class="message-role">AI</div>
+            <div class="message-content"></div>
+        </div>
+    </template>
+</body>
+</html>

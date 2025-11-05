@@ -1,0 +1,8 @@
+[project]
+name = "llm-chat-vllm"
+version = "0.1.0"
+requires-python = ">=3.13"
+dependencies = [
+    "openai>=2.6.1",
+    "vllm>=0.11.0",
+]

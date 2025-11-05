@@ -1,0 +1,24 @@
+services:
+  backend:
+    build:
+      context: backend
+    command: fastapi dev --host 0.0.0.0
+    ports:
+      - 8001:8000
+    volumes:
+      - ./backend:/app
+    models:
+      - llm
+  frontend:
+    depends_on:
+      - backend
+    image: busybox:latest
+    ports:
+      - 8000:80
+    volumes:
+      - ./frontend:/www
+    command: httpd -f -v -h /www
+
+models:
+  llm:
+    model: hf.co/bartowski/Qwen2.5-0.5B-Instruct-GGUF
